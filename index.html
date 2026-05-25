@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Opening Blublue...</title>
+
+  <script>
+    window.onload = function () {
+
+      const params =
+        new URLSearchParams(window.location.search);
+
+      const code = params.get("code");
+
+      if (code) {
+        window.location.href =
+          `trhythm://playlist/share?code=${code}`;
+      }
+    };
+  </script>
+</head>
+
+<body>
+  <h2>Opening Blublue...</h2>
+</body>
+</html>
